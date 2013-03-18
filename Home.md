@@ -1,0 +1,1 @@
+Welcome to the activity-logger wiki!
